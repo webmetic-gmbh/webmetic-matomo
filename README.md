@@ -84,6 +84,10 @@ The lookup endpoint is fixed. For staging/tests it can be overridden without UI 
 
 ## Changelog
 
+### 2.0.0
+- Compatible with Matomo 6. No functional changes over 1.1.0; verified on
+  Matomo 6.0.0 with PHP 8.4. For Matomo 5, use version 1.1.0.
+
 ### 1.1.0
 - Visitor profile shows a Webmetic block with company name, industry, size and
   revenue class of the visitor's most recent identified visit.
